@@ -23,12 +23,12 @@ Doesn't provide any VPN servers or connection settings by itself.
 - [ ] TUN
 - [ ] Display traffic and speed
 - [ ] Subscriptions
- - [ ] Announcement
- - [ ] Auto-refresh
- - [ ] Support URL
- - [ ] Traffic limit (visual only)
- - [ ] Expire date (visual only)
- - [ ] Country flag or image
+  - [ ] Announcement
+  - [ ] Auto-refresh
+  - [ ] Support URL
+  - [ ] Traffic limit (visual only)
+  - [ ] Expire date (visual only)
+  - [ ] Country flag or image
 
 ## Why not Happ?
 Happ is making good work and it's still one of the best GUI clients.
